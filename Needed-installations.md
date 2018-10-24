@@ -14,3 +14,6 @@ The modules can be automaticly installed with pip.
 `python -m pip install SomePackage`
 
 `python -m pip install --upgrade SomePackage`
+
+**Further information**
+https://docs.python.org/3/installing/index.html
