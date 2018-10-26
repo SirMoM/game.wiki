@@ -24,7 +24,9 @@
     1. [Document classes](#Document-classes)  
     1. [Document methods](#Document-methods)  
     1. [Document the module](#Document-methods)   
-
+1. [Naming conventions](#Naming-conventions)
+    1. [General](#General)
+        1. [Naming](#Naming)
 # Type hints in Python
 Type hints along a good documentation makes it easier to understand what is going on.
 Also it makes the life of a programmer easier.
@@ -199,3 +201,28 @@ Import
         to get access to the system time
 """
 ``` 
+
+# Naming conventions
+How stuff should be named.
+
+## General
+Use telling names for variables/attributes, methods and classes.
+
+## Naming
+Variables/attributes stay lowercase and words within should be separated with underline.
+```python
+a_attribute_name: str
+```
+
+Methods/functions stay lowercase and words within should be separated with underline.
+```python
+def method_name():
+    pass
+```
+
+Classes in CamelCase
+```python
+class MyClass:
+    pass
+```
+
