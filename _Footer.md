@@ -1,1 +1,1 @@
-Sir.MoM
+Sir.MoM Gloria Wiki
