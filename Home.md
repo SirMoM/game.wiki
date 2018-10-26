@@ -1,4 +1,8 @@
-Welcome to the game wiki!
+Welcome to the wiki!
 
-##### Table of Contents  
-[Test](https://github.com/SirMoM/game/wiki)
+## Table of Contents
+- [Needed installations](https://github.com/SirMoM/game/wiki/Needed-installations)
+- [Getting started with pygame](https://github.com/SirMoM/game/wiki/Getting-started-with-pygame)
+- [Coding conventions [CC]](https://github.com/SirMoM/game/wiki/Coding-conventions-[CC])
+
+Author: @SirMoM
