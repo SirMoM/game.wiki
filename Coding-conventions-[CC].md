@@ -16,7 +16,7 @@
         1. [Collections](#Collections)
         1. [Maps](#Maps)
         1. [Tuples](#Tuples)
-        1. [Potential None / Null / Nill](#potentionall-none-null-nill)
+        1. [Potential None / Null / Nill](#potential-none--null--nill)
     1. [How type hint methods](#how-to-document-in-python)
         1. [Standard hinting](#type-hints-in-python)
     1. [Class hinting](#Class-hinting)  
