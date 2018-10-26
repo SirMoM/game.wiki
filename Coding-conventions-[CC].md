@@ -9,6 +9,8 @@
 
 ```
 ***
+# ToC
+[ToC](Standard-hinting)
 
 # Type hints in Python
 Type hints along a good documentation makes it easier to understand what is going on.
@@ -57,7 +59,7 @@ This is how you annotate a function definition.
 The template is: \
 def method(param1: type) -> return_type:
 
-### Standard hinting 
+### Standard hinting <a name="Standard-hinting"></a>
 ```python
 def stringify(num: int) -> str:
     return str(num)
