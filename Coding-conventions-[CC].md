@@ -10,7 +10,6 @@
 ```
 ***
 # ToC
-# ToC
 1. [Type hints in Python](#Type-hints-in-Python)
     1. [How type hint Attributes or Variables](#How-type-hint-Attributes-or-Variables)
         1. [Built-in types](#Built-in-types)
