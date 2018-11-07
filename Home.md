@@ -5,4 +5,5 @@ Welcome to the wiki!
 - [Getting started with pygame](https://github.com/SirMoM/game/wiki/Getting-started-with-pygame)
 - [Coding conventions [CC]](https://github.com/SirMoM/game/wiki/Coding-conventions-[CC])
 - [Logging conventions [LC]](https://github.com/SirMoM/game/wiki/Logging-conventions-[LC])
+
 Author: @SirMoM
