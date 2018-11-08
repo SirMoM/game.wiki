@@ -32,7 +32,7 @@ Type hints along a good documentation makes it easier to understand what is goin
 Also it makes the life of a programmer easier.
 
 ## How type hint Attributes or Variables
-***You don"t need to initialize a variable to annotate it*** \
+***You don't need to initialize a variable to annotate it*** \
 
 ### Built-in types
 For simple built-in types, just use the name of the type
