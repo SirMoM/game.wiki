@@ -43,6 +43,10 @@ x: bool = True
 x: str = "test"
 x: bytes = b"test"
 ```
+*The following should only be used for own Types*
+```python
+x = MyType() # type: MyType
+```
 ### Collections
 For collections, the name of the type is capitalized, and the name of the type inside the collection is in brackets.
 ```python
@@ -50,15 +54,28 @@ x: List[int] = [1]
 x: Set[int] = {6, 7}
 ```
 
+*The following should only be used for own Types*
+```python
+x = [MyType()] # type: List[MyType]
+```
+
 ### Maps
 For mappings, we need the types of both keys and values.
 ```python
 x: Dict[str, float] = {"field": 2.0}
 ```
+*The following should only be used for own Types*
+```python
+x= {"field": MyType()} # type: Dict[str, MyTpe]
+```
 ### Tuples
 For tuples, we specify the types of all the elements.
 ```python
 x: Tuple[int, str, float] = (3, "yes", 7.5)
+```
+*The following should only be used for own Types*
+```python
+x = (3, "yes", MyType()) # type: : Tuple[int, str, MyType]
 ```
 
 ### Potential None / Null / Nill
